@@ -1,0 +1,35 @@
+.heroTitle {
+    font-size: 5rem;
+    line-height: 1.15;
+    font-weight: 800;
+}
+
+.herodesc {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: #4b5563;
+}
+
+.image {
+    width: 800px;
+}
+
+.mar {
+    margin-top: 100px;
+}
+
+.bge {
+    background-color: #FEF8F8;
+}
+
+.card {
+    width: 100px;
+    height: 100px;
+    background-color:rgb(235, 112, 112);
+    border-radius: 15px;
+   
+
+}
+.textcolor{
+    color:#64748b ;
+}
